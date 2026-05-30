@@ -1,0 +1,75 @@
+DisNo,Year,Month_Num,Month_Name,Season,Flood_Type,Location,States,Deaths,Affected
+1996-0445-MYS,1996,2,Feb,NE Monsoon,Riverine flood,"Maradu, Long Lama (Northern Sarawak",,,418
+2019-0523-MYS,2019,10,Oct,Transition,Flood (General),Peninsular malaysia,"Kuala Lumpur, Johor, Perak, Negeri Sembilan, Kedah, Perlis, Pulau Pinang, Terengganu, Selangor, Kelantan, Melaka, Pahang",,2412
+1999-0003-MYS,1999,1,Jan,NE Monsoon,Riverine flood,"Pekan (Pahang State), Johor, Terengganu states",,1.0,2000
+2021-0400-MYS,2021,5,May,SW Monsoon,Flood (General),Beaufort and Tenom districts (Sabah state); Sarawak state; Melaka state,"Melaka, Sarawak",,5782
+2021-0524-MYS,2021,8,Aug,SW Monsoon,Flash flood,"Yan, Kuala Muda and Bandar Baharu districts (Kedah state)",,7.0,4828
+2021-0591-MYS,2021,9,Sep,Transition,Flood (General),"Kota Kinabalu, Penampang and Putatan Districts (Sabah state) ; Johor, Sarawak states","Sarawak, Johor",2.0,255
+2018-0063-MYS,2018,2,Feb,NE Monsoon,Flash flood,"Samarahan, Bintulu, Serian, Mukah, Limbang, Sarikei (Sarawak State)",,,4900
+2017-0516-MYS,2017,11,Nov,NE Monsoon,Riverine flood,"Kelantan (Kota Bharu, Pasir Mas, Tumpat, Bachok, Tanah Merah, Pasir Puteh, Kuala Krai, Machang, Jeli) and Terengganu (Besut, Kuala Terengganu, Marang, Dungun, Setiu, Kuala Nerus)",,2.0,13000
+2017-0224-MYS,2017,1,Jan,NE Monsoon,Flood (General),"7 states in Peninsular Malaysia (Kelantan, Terengganu, Johor, Pahang, Malacca, Selangor, Perak, Sabah)","Johor, Perak, Sabah, Terengganu, Selangor, Kelantan, Melaka, Pahang",,5481
+2022-0732-MYS,2022,11,Nov,NE Monsoon,Flood (General),"Kelantan, Pahang, Pulau Pinang, Perak, Selangor, Melaka, and Johor in the Malay Peninsula and Sabah State on Borneo Island","Johor, Perak, Sabah, Pulau Pinang, Selangor, Kelantan, Melaka, Pahang",,3107
+2023-0854-MYS,2023,12,Dec,NE Monsoon,Flood (General),"Johor, Kelantan, Pahang, Sabah, and Terengganu states",,2.0,25676
+2014-0494-MYS,2014,12,Dec,NE Monsoon,Riverine flood,"Sabah, Kelantan, Pahang, Terengganu, Perak, Johor, Selangor, Perlis provinces","Johor, Perak, Sabah, Perlis, Terengganu, Selangor, Kelantan, Pahang",17.0,230000
+2013-0535-MYS,2013,12,Dec,NE Monsoon,Riverine flood,"Kuala Lumpur, Pahang, Terengganu, Johor, Kelantan provinces","Kuala Lumpur, Johor, Terengganu, Kelantan, Pahang",4.0,75000
+1965-0066-MYS,1965,12,Dec,NE Monsoon,Flood (General),Peninsular East coast,,6.0,300000
+1967-0002-MYS,1967,1,Jan,NE Monsoon,Flood (General),"Kelantan, Trengganu",,50.0,140000
+1978-0139-MYS,1978,12,Dec,NE Monsoon,Flood (General),Johore Bahru,,,3000
+2003-0604-MYS,2003,11,Nov,NE Monsoon,Flash flood,"Kuala Terengganu, Kemaman, Marang, Dungun districts (Terengganu province), Kota Bharu district (Kelantan province), Kuantan district (Pahang province)",,5.0,3000
+2006-0113-MYS,2006,2,Feb,NE Monsoon,Riverine flood,"Terengganu, Pahang, Kelantan provinces","Kelantan, Terengganu, Pahang",,4906
+2008-0634-MYS,2008,12,Dec,NE Monsoon,Flash flood,"Pahang, Kelantan, Terengganu, Sarawak provinces","Kelantan, Terengganu, Sarawak, Pahang",,6000
+1970-0070-MYS,1970,12,Dec,NE Monsoon,Flood (General),"West Malaysia, Capital",,61.0,243000
+2001-0505-MYS,2001,8,Aug,SW Monsoon,Flash flood,"Teluk Ipil area (Seberang Perai Selatan district, Pulau Pinang province)",,,10000
+1993-0234-MYS,1993,12,Dec,NE Monsoon,Riverine flood,"Kelantan, Trengganu, Pahang, Perak, Johore and Sabah states",,30.0,25000
+2001-0600-MYS,2001,10,Oct,Transition,Flood (General),"Inanam borough (Kota Kinabalu district, Sabah province), Beaufort, Papar, Penampang, Tuaran districts (Sabah province)",,,5000
+2001-0693-MYS,2001,12,Dec,NE Monsoon,Riverine flood,"Pahang, Kelantan, Terengganu provinces","Kelantan, Terengganu, Pahang",11.0,18000
+2003-0655-MYS,2003,12,Dec,NE Monsoon,Riverine flood,"Kampung Pengkalan, Buang Sayang, Muhibbah Hujung, Muhibbah Baru, Sinar Baru, Lokan, Sri Tanjung areas (Kinabatangan district, Sabah province), Beluran area (Labuk & Sugut district, Sabah province), Kota Marud district (Sabah province)",,,2000
+2004-0119-MYS,2004,3,Mar,Transition,Riverine flood,Johor province,Johor,,9138
+2003-0774-MYS,2003,10,Oct,Transition,Riverine flood,"Kedah, Pahang, Perak provinces","Perak, Pahang, Kedah",3.0,13800
+2005-0506-MYS,2005,7,Jul,SW Monsoon,Flash flood,"Telipok village (Tuaran district, Sabah province), Menggatal area (Kota Kinabalu district, Sabah province)",,4.0,600
+2005-0690-MYS,2005,11,Nov,NE Monsoon,Flash flood,"Kelantan, Terengganu, Kedah, Perlis, Perak provinces","Perak, Perlis, Kedah, Terengganu, Kelantan",9.0,30000
+2007-0021-MYS,2007,1,Jan,NE Monsoon,Riverine flood,"Johor, Pahang provinces","Pahang, Johor",17.0,137533
+2008-0570-MYS,2008,12,Dec,NE Monsoon,Riverine flood,"Cherating area (Kuantan district, Pahang province), Kelantan, Terengganu provinces","Kelantan, Terengganu",,2000
+2015-0021-MYS,2015,1,Jan,NE Monsoon,Riverine flood,Sarawak province,Sarawak,1.0,3000
+2016-0057-MYS,2016,2,Feb,NE Monsoon,Flood (General),"Johor, Melaka, Negri Sembilan, Sarawak province","Melaka, Sarawak, Johor",,6000
+2018-0068-MYS,2018,1,Jan,NE Monsoon,Flood (General),"Kuantan, Rompin, Pekan, Jerantut, Lipis, Bera districts (Pahang state), Johor, Terengganu states","Sabah, Johor",2.0,12000
+2023-0729-MYS,2023,11,Nov,NE Monsoon,Flood (General),"Selangor, Perak, and Pahang states",,,881
+2019-0578-MYS,2019,11,Nov,NE Monsoon,Flood (General),"Johor state; Kota Bharu, Pasir Mas, Tumpat, Bachok, Tanah Merah, Pasir Puteh, Kuala Krai, Machang, Jeli districts (Kelantan state); Pahang state; Marang, Dungun, Kemaman, Hulu Terengganu, Setiu, Besut, Kuala Nerus districts (Terengganu state)","Kuala Lumpur, Pahang, Johor",2.0,15000
+2019-0631-MYS,2019,12,Dec,NE Monsoon,Flood (General),"Terengganu, Kelantan","Kelantan, Terengganu",,4065
+2020-0160-MYS,2020,4,Apr,Transition,Flood (General),Sarawak State (north-west Borneo Island),Sarawak,,2000
+2020-0414-MYS,2020,10,Oct,Transition,Flood (General),"Kota Kinabalu, Kota Belud, Tuaran, Telipok Districts (Sabah State)",,,400
+2020-0559-MYS,2020,12,Dec,NE Monsoon,Riverine flood,"Terengganu, Kelantan, Pahang","Kelantan, Terengganu, Pahang",,9273
+2021-0015-MYS,2021,1,Jan,NE Monsoon,Flood (General),"Beaufort, Kota Marudu, Kudat, Pitas (Sabah State, Borneo's East Malaysia); Serian, Samarahan, Miri, Kuching (Sarawak state)",Sabah,,6000
+2022-0408-MYS,2022,7,Jul,SW Monsoon,Flood (General),Baling District (eastern Kedah State),,3.0,228
+2022-0810-MYS,2022,12,Dec,NE Monsoon,Flood (General),"Kelantan, Terengganu, Pahang, Johor, Perak states","Johor, Perak, Terengganu, Kelantan, Pahang",8.0,60000
+2023-0041-MYS,2023,1,Jan,NE Monsoon,Flood (General),"Johor, Pahang, and Sabah States",,,11000
+1986-0136-MYS,1986,11,Nov,NE Monsoon,Flood (General),East Coast States of Trengganu and Kelantan,,11.0,25000
+1987-0221-MYS,1987,12,Dec,NE Monsoon,Flood (General),East coast states,,3.0,2576
+1988-0509-MYS,1988,11,Nov,NE Monsoon,Riverine flood,Kelantan + East cost states,,27.0,60000
+1983-0152-MYS,1983,12,Dec,NE Monsoon,Flood (General),East coast,,10.0,15000
+2001-0649-MYS,2001,10,Oct,Transition,Flood (General),Kuala Lumpur province,Kuala Lumpur,,200
+2004-0050-MYS,2004,1,Jan,NE Monsoon,Riverine flood,"Kuching, Bau, Mukah, Sibu, Samarahan districts (Sarawak province), Johor Baru, Pontian, Kota Tinggi districts (Johor province)",,3.0,6900
+2004-0635-MYS,2004,12,Dec,NE Monsoon,Riverine flood,"Bera area (Temerluh district, Pahang province), Kuantan, Pekan districts (Pahang province), Kota Bharu, Gua Musang, Kuala Krai, Tanah Merah, Pasir Mas, Machang, Tumpat districts (Kelantan province), Dungun, Kemaman, Hulu Terengganu, Besut, Setiu districts (Terengganu province),",,13.0,15000
+2006-0226-MYS,2006,4,Apr,Transition,Riverine flood,"Kampung Manjoi borough (Ipoh city, Kinta district, Perak province)",,,500
+2009-0610-MYS,2009,11,Nov,NE Monsoon,Riverine flood,"Hulu Terengganu, Besut, Setiu, Dungun, Marang, Kemaman districts (Terengganu province)",,,9082
+2016-0516-MYS,2016,12,Dec,NE Monsoon,Flood (General),"Bachok, Gua Musang, Jeli, Kota Bahru, Machang, Pasir Mas, Pasir Puteh, Tanah Merah, Tumpat, Kuala Krai districts (Kelantan state); Besut, Setiu, Hulu Terengganu, Marang, Dungun, Kemaman (Terengganu state); Kuala Kangsar (Perak state); Pahang; Johor; Sabah; Selangor","Sabah, Pahang, Johor, Selangor",,25000
+2021-0028-MYS,2021,1,Jan,NE Monsoon,Flood (General),"Johor, Pahang, Terengganu, Sabah, Kelantan, Selangor, Perak states","Johor, Perak, Sabah, Terengganu, Selangor, Kelantan, Pahang",8.0,23776
+2021-0686-MYS,2021,10,Oct,Transition,Flash flood,"Kedah, Malacca, Negeri Sembilan, Selangor States, Kuala Lumpur Federal Territory","Kuala Lumpur, Negeri Sembilan, Kedah, Selangor, Melaka",,1000
+2022-0119-MYS,2022,2,Feb,NE Monsoon,Flood (General),"Kelantan, Pahang, and Terengganu","Kelantan, Terengganu, Pahang",6.0,26000
+2022-0131-MYS,2022,3,Mar,Transition,Flood (General),"Kuala Lumpur, Melaka, Negeri Sembilan; Gombak, Hulu Langat, Kuala Langat, Petaling and Sepang (Selangor)","Kuala Lumpur, Melaka, Negeri Sembilan",,1290
+2023-0120-MYS,2023,2,Feb,NE Monsoon,Flood (General),"Johor, Pahang, Malacca, and Negeri Sembilan",,4.0,46630
+2020-0289-MYS,2020,6,Jun,SW Monsoon,Flood (General),"Pontian, Batu Pahat, Muar, Kluang,Tangkak Districts (Johor State)",,,1210
+2020-0272-MYS,2020,6,Jun,SW Monsoon,Flood (General),"Tenom, Kota Belud, Papar, Beaufort, Penampang Districts (Sabah State); Baram, Marudi, Long Lama, Lawas, Limbang districts (Sarawak State)",Sarawak,,9000
+2021-0008-MYS,2021,1,Jan,NE Monsoon,Flood (General),"Serian, Samarahan, Miri, Kuching districts (Sarawak State)",,6.0,3000
+2021-0821-MYS,2021,12,Dec,NE Monsoon,Flash flood,"Pahang, Selangor, Terengganu, Kelantan, Johor, Malacca, Negeri Sembilan, Sabah, Perak and the Federal Territory of Kuala Lumpur","Kuala Lumpur, Johor, Perak, Sabah, Negeri Sembilan, Terengganu, Selangor, Kelantan, Melaka, Pahang",56.0,120000
+1998-0372-MYS,1998,11,Nov,NE Monsoon,Flood (General),Penang & Kedah,,,2500
+2000-0774-MYS,2000,11,Nov,NE Monsoon,Flash flood,"Kuala Krai, Pasir Puteh, Kota Bharu, Pasir Mas, Tumpat districts (Kelantan province), Kubang Pasu, Kota Setar, Padang Terap districts (Kedah province), Besut district (Terengganu province)",,12.0,8000
+2006-0037-MYS,2006,1,Jan,NE Monsoon,Riverine flood,Johor province,Johor,,1112
+2006-0680-MYS,2006,12,Dec,NE Monsoon,Flash flood,"Melaka, Negeri Sembilan, Pahang, Johor provinces","Negeri Sembilan, Melaka, Pahang, Johor",6.0,100000
+2007-0611-MYS,2007,12,Dec,NE Monsoon,Riverine flood,"Johor, Kelantan, Pahang, Terengganu provinces","Kelantan, Terengganu, Pahang, Johor",29.0,29000
+2009-0511-MYS,2009,11,Nov,NE Monsoon,Riverine flood,"Kedah, Terengganu, Kelantan, Perak provinces","Kelantan, Perak, Terengganu, Kedah",,1793
+2011-0020-MYS,2011,1,Jan,NE Monsoon,Riverine flood,Johor province,Johor,2.0,20000
+2016-0307-MYS,2016,7,Jul,SW Monsoon,Flood (General),"Yan, Baling districts (Kedah province), Penang city (Timur Laut district, Pulau Pinang province)",,,441
+2016-0489-MYS,2016,11,Nov,NE Monsoon,Flood (General),Terengganu province,Terengganu,,400
+2017-0477-MYS,2017,11,Nov,NE Monsoon,Flood (General),"Penang, Kedah, Perak","Perak, Pulau Pinang, Kedah",7.0,3500
+2019-0226-MYS,2019,6,Jun,SW Monsoon,Flood (General),"Belaga district (Kapit division, Northern and central Sarawak State)",,,1000

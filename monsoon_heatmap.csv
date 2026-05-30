@@ -1,0 +1,62 @@
+State,Month_Num,Month_Name,Season,Events
+Johor,1,Jan,NE Monsoon,6
+Johor,2,Feb,NE Monsoon,1
+Johor,3,Mar,Transition,1
+Johor,9,Sep,Transition,1
+Johor,10,Oct,Transition,1
+Johor,11,Nov,NE Monsoon,2
+Johor,12,Dec,NE Monsoon,7
+Kedah,10,Oct,Transition,3
+Kedah,11,Nov,NE Monsoon,3
+Kelantan,1,Jan,NE Monsoon,2
+Kelantan,2,Feb,NE Monsoon,2
+Kelantan,10,Oct,Transition,1
+Kelantan,11,Nov,NE Monsoon,3
+Kelantan,12,Dec,NE Monsoon,10
+Kuala Lumpur,3,Mar,Transition,1
+Kuala Lumpur,10,Oct,Transition,3
+Kuala Lumpur,11,Nov,NE Monsoon,1
+Kuala Lumpur,12,Dec,NE Monsoon,2
+Melaka,1,Jan,NE Monsoon,1
+Melaka,2,Feb,NE Monsoon,1
+Melaka,3,Mar,Transition,1
+Melaka,5,May,SW Monsoon,1
+Melaka,10,Oct,Transition,2
+Melaka,11,Nov,NE Monsoon,1
+Melaka,12,Dec,NE Monsoon,2
+Negeri Sembilan,3,Mar,Transition,1
+Negeri Sembilan,10,Oct,Transition,2
+Negeri Sembilan,12,Dec,NE Monsoon,2
+Pahang,1,Jan,NE Monsoon,3
+Pahang,2,Feb,NE Monsoon,2
+Pahang,10,Oct,Transition,2
+Pahang,11,Nov,NE Monsoon,2
+Pahang,12,Dec,NE Monsoon,10
+Perak,1,Jan,NE Monsoon,2
+Perak,10,Oct,Transition,2
+Perak,11,Nov,NE Monsoon,4
+Perak,12,Dec,NE Monsoon,3
+Perlis,10,Oct,Transition,1
+Perlis,11,Nov,NE Monsoon,1
+Perlis,12,Dec,NE Monsoon,1
+Pulau Pinang,10,Oct,Transition,1
+Pulau Pinang,11,Nov,NE Monsoon,2
+Sabah,1,Jan,NE Monsoon,4
+Sabah,11,Nov,NE Monsoon,1
+Sabah,12,Dec,NE Monsoon,3
+Sarawak,1,Jan,NE Monsoon,1
+Sarawak,2,Feb,NE Monsoon,1
+Sarawak,4,Apr,Transition,1
+Sarawak,5,May,SW Monsoon,1
+Sarawak,6,Jun,SW Monsoon,1
+Sarawak,9,Sep,Transition,1
+Sarawak,12,Dec,NE Monsoon,1
+Selangor,1,Jan,NE Monsoon,2
+Selangor,10,Oct,Transition,2
+Selangor,11,Nov,NE Monsoon,1
+Selangor,12,Dec,NE Monsoon,3
+Terengganu,1,Jan,NE Monsoon,2
+Terengganu,2,Feb,NE Monsoon,2
+Terengganu,10,Oct,Transition,1
+Terengganu,11,Nov,NE Monsoon,3
+Terengganu,12,Dec,NE Monsoon,10
